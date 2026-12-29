@@ -177,6 +177,7 @@ set(CORE_SOURCE_FILES
 	Utilities/RapidJSONUtilities.cpp
 	Utilities/StringUtilities.h
 	Utilities/StringUtilities.cpp
+	Utilities/TemperatureUtilities.h
 	Utilities/ThreadUtilities.h
 	Utilities/TidyHTMLUtilities.h
 	Utilities/TidyHTMLUtilities.cpp
